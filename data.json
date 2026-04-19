@@ -1,0 +1,46 @@
+{
+    "users": [
+        {
+            "name": "pragati",
+            "email": "pragatisethi2@gmail.com",
+            "age": 23,
+            "sex": "Female",
+            "password": "12345678"
+        },
+        {
+            "name": "user",
+            "email": "pragati.qriocity@gmail.com",
+            "age": 24,
+            "sex": "Female",
+            "password": "12345678"
+        },
+        {
+            "name": "user",
+            "email": "pragati.qriocity@gmail.com",
+            "age": 24,
+            "sex": "Female",
+            "password": "1234"
+        },
+        {
+            "name": "test",
+            "email": "test@gmail.com",
+            "age": 22,
+            "sex": "Male",
+            "password": "123456"
+        },
+        {
+            "name": "mukesh",
+            "email": "mukeshraj007zz@gmail.com",
+            "age": 21,
+            "sex": "Male",
+            "password": "mukesh"
+        },
+        {
+            "name": "test",
+            "email": "mukeshraj007zz@gmail.com",
+            "age": 30,
+            "sex": "Male",
+            "password": "12345"
+        }
+    ]
+}
